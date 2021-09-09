@@ -1,4 +1,4 @@
-# GraphQL Code Generator
+# Installation
 [GraphQL Code Generator](https://www.graphql-code-generator.com/docs/getting-started/index)
 ## What is GraphQL Code Generator?
 GraphQL Code Generator is a CLI tool that can generate TypeScript typings out of a GraphQL schema.
